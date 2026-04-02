@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Orçamento de TI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="area-principal">
+        <header>
+            <h1>Simulador de Orçamento de TI</h1>
+            <p>Selecione os serviços desejados para visualizar o investimento total.</p>
+        </header>
+
+        <section class="lista-de-servicos">
+            <label class="cartao">
+                <input type="checkbox" class="checkbox-servico" value="820.00">
+                <div class="conteudo-cartao">
+                    <h3>Landing Page</h3>
+                    <p>Página única de alta conversão.</p>
+                    <span class="preco">R$ 820,00</span>
+                </div>
+            </label>
+
+            <label class="cartao">
+                <input type="checkbox" class="checkbox-servico" value="3530.00">
+                <div class="conteudo-cartao">
+                    <h3>E-COMERCE</h3>
+                    <p>Loja virtual completa com carrinho e outras funcionalidades.</p>
+                    <span class="preco">R$ 3.530,00</span>
+                </div>
+            </label>
+
+            <label class="cartao">
+                <input type="checkbox" class="checkbox-servico" value="1201.00">
+                <div class="conteudo-cartao">
+                    <h3>Integração de API</h3>
+                    <p>Conexão com gateways de pagamento e etc.</p>
+                    <span class="preco">R$ 1.201,00</span>
+                </div>
+            </label>
+
+            <label class="cartao">
+                <input type="checkbox" class="checkbox-servico" value="650.00">
+                <div class="conteudo-cartao">
+                    <h3>Hospedagem & BD</h3>
+                    <p>Configuração de servidor e banco de dados.</p>
+                    <span class="preco">R$ 650,00</span>
+                </div>
+            </label>
+        </section>
+
+        <section class="secao-total">
+            <button type="button" id="botao-calcular">Calcular</button>
+            <h2>Valor Total Estimado:</h2>
+            <h3 id="valor-total">R$ 0.00</h3>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
